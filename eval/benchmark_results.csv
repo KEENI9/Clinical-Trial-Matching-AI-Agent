@@ -1,0 +1,21 @@
+Case ID,Specialty,Condition,Top-1 Hit,Top-5 Hit,Top-1 NCT,Top-1 Score,Trials Evaluated
+C01,Endocrinology,Type 2 Diabetes,True,True,NCT05041491,100,25
+C02,Oncology,Non-Small Cell Lung Cancer,True,True,NCT07144280,100,25
+C03,Oncology,Breast Cancer,True,True,NCT07503808,100,25
+C04,Cardiology,Heart Failure,True,True,NCT07037459,93,25
+C05,Cardiology,Atrial Fibrillation,True,True,NCT07625215,100,25
+C06,Neurology,Alzheimer Disease,True,True,NCT07756294,100,25
+C07,Neurology,Parkinson Disease,True,True,NCT07227896,100,25
+C08,Neurology,Multiple Sclerosis,True,True,NCT07225868,100,25
+C09,Pulmonology,Asthma,True,True,NCT07219173,93,25
+C10,Pulmonology,COPD,True,True,NCT01776398,100,25
+C11,Rheumatology,Rheumatoid Arthritis,True,True,NCT06570798,100,25
+C12,Gastroenterology,Ulcerative Colitis,True,True,NCT03816345,100,25
+C13,Nephrology,Chronic Kidney Disease,True,True,NCT07857200,93,25
+C14,Psychiatry,Major Depressive Disorder,True,True,NCT07217223,93,25
+C15,Oncology,Prostate Cancer,True,True,NCT06084338,100,25
+C16,Oncology,Melanoma,True,True,NCT06418204,100,25
+C17,Dermatology,Atopic Dermatitis,True,True,NCT06096857,100,25
+C18,Endocrinology,Obesity,True,True,NCT07806838,100,25
+C19,Hematology,Sickle Cell Disease,True,True,NCT06506461,100,25
+C20,Infectious Disease,HIV,True,True,NCT07834853,100,25
