@@ -1,4 +1,5 @@
 \# Clinical Trial Matching AI Agent
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://clinical-trial-matching-ai-agent-23tfwhc2jxymhqjo5jmyqy.streamlit.app/)
 
 
 
